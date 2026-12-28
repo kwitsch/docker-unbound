@@ -1,6 +1,5 @@
-.github
-.git
-.dockerignore
-LICENSE
-Dockerfile
-*.md
+*
+!bootstrap.conf
+!unbound.conf
+!entrypoint.sh
+!healthcheck.sh
